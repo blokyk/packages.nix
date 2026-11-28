@@ -52,7 +52,7 @@ in {
           type = with lib.types; listOf (enum (attrNames config.jj.atoms));
 
           # enable all atoms by default, with spaces between all of them
-          default = [ "at" " " "remote" " " "change" " " "desc" " " "status" " " "op"];
+          default = lib.intersperse " " [ "at" "remote" "change" "desc" "status" "op"];
           example = [ "at" " " "remote" " " "desc" ];
         };
 
