@@ -181,8 +181,14 @@ in {
     );
 
     jj.atoms = {
-      " ".content = ''res+=" "'';
-      spacer.content = ''res+=" "'';
+      " ".content = cfg.atoms.spacer.content;
+      spacer.content = ''
+        # if there isn't already a space at the end, add one to finalRes directly (so that they can be collapsed easily);
+        # if there is, we just don't add anything, so that empty atoms don't create dead space
+        if [[ "''${__finalRes[-1]}" != " " ]]; then
+          __finalRes+=" "
+        fi
+      '';
 
       # bookmark name and distance from @
       at.content = ''
@@ -362,7 +368,7 @@ in {
             )
           }
 
-          local res
+          local __finalRes
 
           ${
             lib.concatMapStringsSep "\n\n" (
@@ -370,15 +376,20 @@ in {
                 # atom: ${atom}
 
                 () {
+                  local res
+
                   ${cfg.atoms.${atom}.content}
-                  res+='%b%u%s%f%k'
+
+                  if [[ "$res" != "" ]]; then
+                    __finalRes+="%b%u%s%f%k$res"
+                  fi
                 }
               ''
             ) cfg.enabledAtoms
           }
 
           # return results
-          echo $res
+          echo "$__finalRes%b%u%s%f%k"
         }
 
         function jj_status_callback() {
