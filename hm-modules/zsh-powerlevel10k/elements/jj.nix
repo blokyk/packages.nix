@@ -133,6 +133,32 @@ in {
                   '';
                 };
 
+                statusIcons = mkOption {
+                  description = ''
+                    The icons that should be displayed when the current change is conflicted, divergent, hidden, or immutable (or any combination of these).
+                  '';
+                  type = types.submodule {
+                    options = {
+                      conflict = mkOption {
+                        type = types.str;
+                        default = "💥";
+                      };
+                      divergent = mkOption {
+                        type = types.str;
+                        default = "🚧";
+                      };
+                      hidden = mkOption {
+                        type = types.str;
+                        default = "👻";
+                      };
+                      immutable = mkOption {
+                        type = types.str;
+                        default = "🔒";
+                      };
+                    };
+                  };
+                };
+
                 content = mkOption {
                   type = types.lines;
                 };
@@ -223,8 +249,11 @@ in {
       change.content = ''
         res+="%B%F{magenta}$VCS_STATUS_CHANGE[1]%b%F{244}$VCS_STATUS_CHANGE[2]"
 
-        # '💥🚧👻🔒' if the repo is in an unusual state.
-        [[ -n $VCS_STATUS_ACTION     ]] && res+=" %F{red}$VCS_STATUS_ACTION"
+        # if the repo is in an unusual state.
+        (( VCS_STATUS_ACTION[(Ie)conflict] )) && res+=" %F{red}${cfg.atoms.change.statusIcons.conflict}"
+        (( VCS_STATUS_ACTION[(Ie)divergent] )) && res+=" %F{red}${cfg.atoms.change.statusIcons.divergent}"
+        (( VCS_STATUS_ACTION[(Ie)hidden] )) && res+=" %F{red}${cfg.atoms.change.statusIcons.hidden}"
+        (( VCS_STATUS_ACTION[(Ie)immutable] )) && res+=" %F{red}${cfg.atoms.change.statusIcons.immutable}"
 
         ${lib.optionalString cfg.atoms.change.showCommitID ''
           res+=" %B%F{blue}$VCS_STATUS_COMMIT[1]%b%F{244}$VCS_STATUS_COMMIT[2]"
@@ -337,18 +366,18 @@ in {
                     change_id.shortest(4).rest(),
                     commit_id.shortest(4).prefix(),
                     commit_id.shortest(4).rest(),
-                    concat(
-                      if(conflict, "💥"),
-                      if(divergent, "🚧"),
-                      if(hidden, "👻"),
-                      if(immutable, "🔒"),
+                    separate("+",
+                      if(conflict, "conflict"),
+                      if(divergent, "divergent"),
+                      if(hidden, "hidden"),
+                      if(immutable, "immutable"),
                     ),
                   )'
             ))
 
             VCS_STATUS_CHANGE=($change[1] $change[2])
             VCS_STATUS_COMMIT=($change[3] $change[4])
-            VCS_STATUS_ACTION="$change[5]"
+            VCS_STATUS_ACTION=(''${(s/+/)change[5]}) # split each status, but don't keep empty entries
 
             VCS_STATUS_COMMIT_SUMMARY=$(
               jj log --no-graph --limit 1 -r "$HEAD" -T "description.first_line()"
