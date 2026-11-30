@@ -25,9 +25,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "825a8b5e87c0f3d3d99bc0f1bfb33f21c3cdd232",
-      "url": "https://github.com/joedefen/console-window/archive/825a8b5e87c0f3d3d99bc0f1bfb33f21c3cdd232.tar.gz",
-      "hash": "sha256-ceGt8fLQeS5UR4/WAkdNbk+bqTq31Ks52zvckyDG8wE="
+      "revision": "e44e7e013f6d4acc0ac7041e04ff7b4df050e377",
+      "url": "https://github.com/joedefen/console-window/archive/e44e7e013f6d4acc0ac7041e04ff7b4df050e377.tar.gz",
+      "hash": "sha256-Elqzum9jg1hG0LR2GbcPb8/u777H6C846nC7WPJq5/o="
     },
     "gnome-github-manager": {
       "type": "Git",
@@ -63,9 +63,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "529b7446ace8f676a0899bea3518e7c25934f307",
-      "url": "https://github.com/joedefen/grub-wiz/archive/529b7446ace8f676a0899bea3518e7c25934f307.tar.gz",
-      "hash": "sha256-MMZuXb9UA+wsf9UV3Mu19spqoSFW+vslT0R098Is9lY="
+      "revision": "78a19f8958e93d7811df7478d9867f11d9c26411",
+      "url": "https://github.com/joedefen/grub-wiz/archive/78a19f8958e93d7811df7478d9867f11d9c26411.tar.gz",
+      "hash": "sha256-75il0sajxcx5Hu83QOrDct8TvzIPiJXPtydUJ/bP9CQ="
     },
     "grub2-theme-preview": {
       "type": "GitRelease",

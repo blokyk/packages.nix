@@ -7,7 +7,7 @@
 }:
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "grub-wiz";
-  version = "0.8.19";
+  version = "2.1.1";
   pyproject = true;
 
   src = pins.grub-wiz;
