@@ -186,9 +186,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "26721c1deb4dcea4626071adf16a48f4cf900244",
-      "url": "https://github.com/antonWetzel/typst-languagetool/archive/26721c1deb4dcea4626071adf16a48f4cf900244.tar.gz",
-      "hash": "sha256-3Op5sD0rduZrVClfK4OZQOQVZEQXbTR2Z0OXC/Kk7Xg="
+      "revision": "c90e6675497dbf130e3ed4054e0ad3ace9759349",
+      "url": "https://github.com/antonWetzel/typst-languagetool/archive/c90e6675497dbf130e3ed4054e0ad3ace9759349.tar.gz",
+      "hash": "sha256-7dHDGMU5qO7WEvj2bNPkZrBVJfwpsOrsMEClZU4QQio="
     },
     "voltorb": {
       "type": "Git",
