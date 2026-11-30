@@ -99,6 +99,19 @@
       "url": "https://api.github.com/repos/Jkeyuk/JDBrowser/tarball/refs/tags/1.4",
       "hash": "sha256-0i0JNrmphqCVC5vAndHMRZDeRrbUZwJVvz82IKOldOk="
     },
+    "jj-patch-edit": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "aslatter",
+        "repo": "jj-patch-edit"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "e2021c1885c77d1ea20b998894e5ef02a07b57c5",
+      "url": "https://github.com/aslatter/jj-patch-edit/archive/e2021c1885c77d1ea20b998894e5ef02a07b57c5.tar.gz",
+      "hash": "sha256-gcFTtn10xz20cezdsfUhXGRiSJWm83Z4SYTNC8XKPh0="
+    },
     "nix-otel": {
       "type": "Git",
       "repository": {
