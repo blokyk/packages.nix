@@ -78,10 +78,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "2.10.0",
-      "revision": "837360a0b80d12dfd5853f60ef6aa22f9a765f0b",
-      "url": "https://api.github.com/repos/hartwork/grub2-theme-preview/tarball/refs/tags/2.10.0",
-      "hash": "sha256-PRlVoPGToGUHfzTKYossiyusS4U1CTtHvnq4/7Zv7Dg="
+      "version": "2.10.2",
+      "revision": "651a3ca46926e03bf1be9c9d1a023cce68bd24aa",
+      "url": "https://api.github.com/repos/hartwork/grub2-theme-preview/tarball/refs/tags/2.10.2",
+      "hash": "sha256-KBjZgDa2wSgSnmB5gKIgETGl0zOqBsw37m+nN69vMAA="
     },
     "jdbrowser": {
       "type": "GitRelease",

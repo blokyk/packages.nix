@@ -10,15 +10,11 @@
   OVMF,
   qemu,
   xorriso,
-
-  nix-update-script,
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "grub2-theme-preview";
   version = pins.grub2-theme-preview.version;
-
-  __structuredAttrs = true;
 
   src = pins.grub2-theme-preview;
 
