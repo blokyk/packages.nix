@@ -22,7 +22,7 @@ let
   '';
 in {
   pname = "pdf-extract-svg";
-  version = "0.1+unstable-2026-01-16";
+  version = "0.1+unstable-2026-11-08";
   pyproject = true;
 
   src = pins.pdf-extract-svg;

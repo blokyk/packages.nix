@@ -141,9 +141,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "31d8e8ffcec4702c791bfa523e124db0bed99a4c",
-      "url": "https://github.com/mbrukman/pdf-extract-svg/archive/31d8e8ffcec4702c791bfa523e124db0bed99a4c.tar.gz",
-      "hash": "sha256-LQg/wbkoWTFwPUpw0Xcrq6bM/3EMBiw/95gBM9c1MLQ="
+      "revision": "2f9e6034e2217882dce74ae0a9062fa545126a3e",
+      "url": "https://github.com/mbrukman/pdf-extract-svg/archive/2f9e6034e2217882dce74ae0a9062fa545126a3e.tar.gz",
+      "hash": "sha256-6sJ6/DlJFy695gJmmOiTll9hj6R2XUFt2CHCblpNkUU="
     },
     "qman": {
       "type": "GitRelease",
