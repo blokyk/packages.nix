@@ -35,6 +35,7 @@
         cookiecutter = ./hm-modules/cookiecutter;
         hm-utils = ./hm-modules/hm-utils;
         ringboard = ./hm-modules/ringboard;
+        xdg-custom-mime-types = ./hm-modules/xdg-custom-mime-types;
         zsh-patina = ./hm-modules/zsh-patina;
         zsh-powerlevel10k = ./hm-modules/zsh-powerlevel10k;
         zsh-utils = ./hm-modules/zsh-utils;
