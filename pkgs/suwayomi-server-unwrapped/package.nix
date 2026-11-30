@@ -22,7 +22,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   outputHashAlgo = "sha256";
   outputHashMode = "flat";
-  outputHash = "sha256-pawW7E8tkFktnKCdWUw+M8FgV1RHcW1vDyDUKEu7BNQ=";
+  outputHash = "sha256-vFUxerJpzw/2ljHfAOrLcu3gqQqJ7dx2IjFAyQ44njk=";
 
   postPatch = ''
     # set the version correctly

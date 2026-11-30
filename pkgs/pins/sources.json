@@ -172,10 +172,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v2.3.2243",
-      "revision": "1d583ca4a718646e17a4c62d23fe8e5edccaf774",
-      "url": "https://api.github.com/repos/Suwayomi/Suwayomi-Server/tarball/refs/tags/v2.3.2243",
-      "hash": "sha256-QKI014c7ktf6OGB1pd7gKzVGiqBGSZjpMecn2Adu3Ik="
+      "version": "v2.4.2373",
+      "revision": "9f8cc818b5df6d0e7e10e0de415903635d2c04de",
+      "url": "https://api.github.com/repos/Suwayomi/Suwayomi-Server/tarball/refs/tags/v2.4.2373",
+      "hash": "sha256-yVoFA18/Trv3XOyCYCKc/DoudMsZhzw18VLNpltG1VI="
     },
     "typst-languagetool": {
       "type": "Git",
