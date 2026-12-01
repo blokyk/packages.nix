@@ -312,12 +312,15 @@ in {
             VCS_STATUS_OP
 
           () {
-            local HEAD='${
-              {
-                squash = "@-";
-                edit = "@";
-              }.${cfg.workflow}
-            }'
+            local HEAD=${
+              if cfg.workflow == "squash" then
+                # if this is the squash workflow, treat the first change
+                # that doesn't have a description as the head revision
+                ''"$(jj log --no-graph --limit 1 -r '::@ ~ description("")' -T 'change_id')"''
+              else
+                # for unknown workflows, use @ as the head revision
+                "'@'"
+            }
 
             local branch=$(
               jj log --no-graph --limit 1 -r "
