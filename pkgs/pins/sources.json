@@ -1,21 +1,5 @@
 {
   "pins": {
-    "baker": {
-      "type": "GitRelease",
-      "repository": {
-        "type": "GitHub",
-        "owner": "aliev",
-        "repo": "baker"
-      },
-      "pre_releases": false,
-      "version_upper_bound": null,
-      "release_prefix": null,
-      "submodules": false,
-      "version": "v0.16.1",
-      "revision": "6e335d8cd27b29fb48691e39c8f2f2e57e344a63",
-      "url": "https://api.github.com/repos/aliev/baker/tarball/refs/tags/v0.16.1",
-      "hash": "sha256-F7szVifQuetsdPQcMe6OvmPF0PdCWOn0mVyOodP6WXc="
-    },
     "console-window": {
       "type": "Git",
       "repository": {
